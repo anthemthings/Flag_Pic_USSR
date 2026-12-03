@@ -1,0 +1,138 @@
+# CC0 1.0 Universal (CC0 1.0) Public Domain Dedication
+=====================================================
+
+The person who associated a work with this deed has dedicated the work to the
+public domain by waiving all of his or her rights to the work worldwide under
+copyright law, including all related and neighboring rights, to the extent
+allowed by law.
+
+Attribution is not required, but it is always appreciated. Giving credit helps
+others discover the original sources and learn more about the artwork. :)
+
+
+
+WORK DEDICATED TO PUBLIC DOMAIN:
+---------------------------------
+
+----
+
+1. Albanian SSR.png
+
+Original source:
+Title: Flag of the Armenian Soviet Socialist Republic (1952–1990).svg
+Source: Wikimedia Commons
+Original licence: Public Domain
+
+Original file:
+https://commons.wikimedia.org/wiki/File:Flag_of_the_Armenian_Soviet_Socialist_Republic_(1952%E2%80%931990).svg
+
+Modifications by anthemthings:
+
+- Used the Armenian SSR flag as the original base.
+- Changed the middle horizontal blue stripe to black.
+
+
+----
+
+2. Austrian SSR.png
+
+Original source:
+Title: Flag of the Armenian Soviet Socialist Republic (1952–1990).svg
+Source: Wikimedia Commons
+Original licence: Public Domain
+
+Original file:
+https://commons.wikimedia.org/wiki/File:Flag_of_the_Armenian_Soviet_Socialist_Republic_(1952%E2%80%931990).svg
+
+Modifications by anthemthings:
+
+- Used the Armenian SSR flag as the original base.
+- Changed the middle horizontal blue stripe to white.
+
+
+----
+
+3. Polish SSR.png
+
+Original source:
+Title: Flag of the Soviet Union.svg
+Source: Wikimedia Commons
+Original licence: Public Domain
+
+Original file:
+https://commons.wikimedia.org/wiki/File:Flag_of_the_Soviet_Union.svg
+
+Modifications by anthemthings:
+
+- Used the Soviet Union flag as the original base.
+- Created a diagonal using the Line Tool.
+- Made the area on the right side of the line white.
+- Changed the dividing line back to its original red colour.
+
+
+----
+
+4. Jiangxi Soviet.png
+
+Original source:
+Title: Flag of the Soviet Union.svg
+Source: Wikimedia Commons
+Original licence: Public Domain
+
+Original file:
+https://commons.wikimedia.org/wiki/File:Flag_of_the_Soviet_Union.svg
+
+Additional resource:
+Font: Ma Shan Zheng
+Source: Google Fonts
+Font licence: SIL Open Font License 1.1 (OFL)
+
+Modifications by anthemthings:
+
+- Used the Soviet Union flag as the original base.
+- Added Chinese writing "共中" using the Google Font Ma Shan Zheng.
+
+
+----
+
+SOURCE CLARIFICATION:
+---------------------
+
+The third design was independently modified using the
+public-domain Soviet Union flag source identified above.
+
+I did NOT download, modify, or redistribute the file:
+"Flag of Polish SSR.png" from Wikimedia Commons,
+which is licensed under CC BY-SA 4.0.
+
+The CC BY-SA 4.0 file is not included in the source
+material or derivative chain of the Polish SSR design.
+
+
+EDUCATIONAL PURPOSE DISCLAIMER:
+--------------------------------
+
+These works are created and shared for historical, educational, and
+documentary purposes only.
+
+The creator:
+
+- Does NOT endorse any political ideology represented by these flags.
+- Created these artworks purely for historical documentation and education.
+
+The creator does not claim responsibility for uses of these
+artworks by others, subject to applicable law.
+
+
+NOTES:
+------
+
+The original flag source materials are identified above and are in the
+public domain.
+
+The creator dedicates all original contributions to these works
+to the public domain under CC0 1.0, to the fullest extent
+permitted by law.
+
+For more information:
+https://creativecommons.org/publicdomain/zero/1.0/
