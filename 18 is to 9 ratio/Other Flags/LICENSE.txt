@@ -95,6 +95,24 @@ Modifications by anthemthings:
 
 ----
 
+5. Chinese SSR.png
+
+Original source:
+Title: Flag of the Karelo-Finnish Soviet Socialist Republic (1953–1956).svg
+Source: Wikimedia Commons
+Original licence: Public Domain
+
+Original file:
+https://commons.wikimedia.org/wiki/File:Flag_of_the_Karelo-Finnish_Soviet_Socialist_Republic_(1953%E2%80%931956).svg
+
+
+Modifications by anthemthings:
+- Used the Karelo-Finnish Soviet  Socialist Republic flag as the original base.
+- Changed the blue stripe to Yellow (#FFD800).
+- Changed the green stripe to Soviet Red (#009A30).
+
+
+
 SOURCE CLARIFICATION:
 ---------------------
 
